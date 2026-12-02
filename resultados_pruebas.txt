@@ -1,0 +1,20 @@
+test_busqueda_simulada (test_core.Negocio.test_busqueda_simulada) ... ok
+test_cantidades_invalidas (test_core.Negocio.test_cantidades_invalidas) ... ok
+test_delivery_pagado (test_core.Negocio.test_delivery_pagado) ... ok
+test_duplicado (test_core.Negocio.test_duplicado) ... ok
+test_filtro (test_core.Negocio.test_filtro) ... ok
+test_herramienta_no_autorizada (test_core.Negocio.test_herramienta_no_autorizada) ... ok
+test_orquestacion_simulada (test_core.Negocio.test_orquestacion_simulada) ... ok
+test_privacidad (test_core.Negocio.test_privacidad) ... ok
+test_recojo (test_core.Negocio.test_recojo) ... ok
+test_salida (test_core.Negocio.test_salida) ... ok
+test_sku_inexistente (test_core.Negocio.test_sku_inexistente) ... ok
+test_stock_agotado (test_core.Negocio.test_stock_agotado) ... ok
+test_stock_insuficiente (test_core.Negocio.test_stock_insuficiente) ... ok
+test_stock_priorizado (test_core.Negocio.test_stock_priorizado) ... ok
+test_umbral_exacto (test_core.Negocio.test_umbral_exacto) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.020s
+
+OK

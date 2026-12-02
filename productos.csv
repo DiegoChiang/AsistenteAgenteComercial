@@ -1,0 +1,13 @@
+SKU;Categoria;Producto;Precio_PEN;Stock;Uso
+NT01;Mini PC;Mini PC Ryzen 5 16GB 512GB;1499.00;8;Oficina y estudio
+NT02;Mini PC;Mini PC Ryzen 7 32GB 1TB;2199.00;5;Analitica y desarrollo
+NT03;Laptop;Laptop Core i5 16GB 512GB;2499.00;6;Estudio y productividad
+NT04;Laptop;Laptop Ryzen 7 32GB 1TB;3599.00;3;Desarrollo y multitarea
+NT05;Monitor;Monitor IPS 24 pulgadas FHD;499.00;12;Oficina y estudio
+NT06;Monitor;Monitor IPS 27 pulgadas QHD;899.00;7;Analitica y multitarea
+NT07;Accesorio;Teclado y mouse inalambricos;119.00;20;Productividad
+NT08;Accesorio;Hub USB-C 6 puertos;99.00;14;Conectividad
+NT09;Accesorio;Webcam Full HD;139.00;9;Videollamadas
+NT10;Almacenamiento;SSD externo 1TB USB-C;299.00;10;Respaldo y almacenamiento
+NT11;Almacenamiento;SSD externo 2TB USB-C;499.00;0;Respaldo y almacenamiento
+NT12;Accesorio;Audifonos USB con microfono;89.00;16;Videollamadas

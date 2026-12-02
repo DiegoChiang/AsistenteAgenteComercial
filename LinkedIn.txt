@@ -1,0 +1,11 @@
+NovaTech Perú | Asistente comercial con IA generativa
+
+Desarrollé un prototipo de asistente comercial para orientar la selección de equipos informáticos y generar cotizaciones de forma conversacional.
+
+La arquitectura combina Python, Streamlit, un modelo de lenguaje, memoria de conversación, reglas de negocio y Function Calling. Las herramientas consultan el catálogo y validan disponibilidad, cantidades y tarifas de entrega; los importes se calculan mediante lógica determinista.
+
+El proyecto incorpora controles básicos de entrada y salida, además de métricas de latencia, tokens y uso de herramientas. Las 15 pruebas automatizadas de la lógica comercial y la orquestación simulada fueron satisfactorias.
+
+El catálogo es ficticio y las cotizaciones son informativas. El objetivo es demostrar cómo integrar la capacidad conversacional de un LLM con procesos de negocio verificables.
+
+#InteligenciaArtificial #AIEngineering #Python #Streamlit #GenerativeAI

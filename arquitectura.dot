@@ -1,0 +1,27 @@
+digraph NovaTech {
+ graph [rankdir=TB,bgcolor="white",pad="0.22",nodesep="0.38",ranksep="0.42",fontname="DejaVu Sans",label="NOVATECH PERÚ  |  ARQUITECTURA FUNCIONAL",labelloc=t,fontsize=16,fontcolor="#18324A"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=10,color="#ACC2CE",fillcolor="#EEF4F6",fontcolor="#18324A",margin="0.16,0.10"];
+ edge [fontname="DejaVu Sans",fontsize=8,color="#607D8B",fontcolor="#405A6B",arrowsize=0.7];
+ user [label="Cliente\nConsola / Streamlit",fillcolor="#E8F2FF"];
+ input [label="01  Guardrail de entrada\nLongitud y datos sensibles"];
+ orch [label="02  Orquestador Python\nContexto JSON + selección de flujo",fillcolor="#D9EDEA"];
+ rules [label="00  Precarga\nreglas.txt + fichas CSV",shape=folder];
+ mem [label="Memoria temporal\n8 turnos / Session State",shape=cylinder];
+ llm [label="03  API OpenAI\nLLM + Function Calling",fillcolor="#DCE9F8"];
+ routing [label="¿Solicita herramienta?",shape=diamond,style=filled,fillcolor="#FFF2D6",margin="0.05"];
+ search [label="buscar_productos\nCategoría, presupuesto, stock",fillcolor="#D9EDEA"];
+ quote [label="cotizar_pedido\nSKU, cantidad, tarifa, total",fillcolor="#D9EDEA"];
+ csv [label="productos.csv\n12 SKU | lectura local",shape=cylinder];
+ output [label="04  Guardrail de salida\nResultados comerciales desde Python"];
+ response [label="05  Respuesta al cliente\nActualización de memoria",fillcolor="#E8F2FF"];
+ metrics [label="Observabilidad\nTokens, latencia, herramientas",fillcolor="#F3E8F7"];
+ user -> input -> orch;
+ rules -> orch; mem -> orch;
+ orch -> llm -> routing;
+ routing -> search [label="consulta"]; routing -> quote [label="cotización"]; routing -> output [label="no",minlen=2];
+ search -> csv [dir=both]; quote -> csv [dir=both];
+ search -> llm [label="JSON",constraint=false]; quote -> llm [label="JSON",constraint=false];
+ search -> output [style=dashed];quote -> output [style=dashed];
+ output -> response; response -> mem [style=dashed,constraint=false,label="historial"]; orch -> metrics [style=dashed,constraint=false];
+ {rank=same;rules;orch;mem;metrics};{rank=same;search;quote;csv};
+}
